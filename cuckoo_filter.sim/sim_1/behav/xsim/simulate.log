@@ -1,0 +1,21 @@
+Time resolution is 1 ps
+Note: Test Case 1: 27 / 5
+Time: 60 ns  Iteration: 0  Process: /division_ckt_tb/stim_proc  File: D:/coding/vivado_codes/cuckoo_filter/cuckoo_filter.srcs/sim_1/new/tb_division_ckt.vhd
+Note: Test Case 2: 100 / 10
+Time: 270 ns  Iteration: 1  Process: /division_ckt_tb/stim_proc  File: D:/coding/vivado_codes/cuckoo_filter/cuckoo_filter.srcs/sim_1/new/tb_division_ckt.vhd
+Note: Test Case 3: 8 / 12
+Time: 490 ns  Iteration: 1  Process: /division_ckt_tb/stim_proc  File: D:/coding/vivado_codes/cuckoo_filter/cuckoo_filter.srcs/sim_1/new/tb_division_ckt.vhd
+Note: Test Case 4: 255 / 1
+Time: 710 ns  Iteration: 1  Process: /division_ckt_tb/stim_proc  File: D:/coding/vivado_codes/cuckoo_filter/cuckoo_filter.srcs/sim_1/new/tb_division_ckt.vhd
+Note: Test Case 5: 0 / 7
+Time: 930 ns  Iteration: 1  Process: /division_ckt_tb/stim_proc  File: D:/coding/vivado_codes/cuckoo_filter/cuckoo_filter.srcs/sim_1/new/tb_division_ckt.vhd
+Note: Simulation Finished
+Time: 1150 ns  Iteration: 1  Process: /division_ckt_tb/stim_proc  File: D:/coding/vivado_codes/cuckoo_filter/cuckoo_filter.srcs/sim_1/new/tb_division_ckt.vhd
+Note: Test Case 1: 27 / 5
+Time: 60 ns  Iteration: 0  Process: /division_ckt_tb/stim_proc  File: D:/coding/vivado_codes/cuckoo_filter/cuckoo_filter.srcs/sim_1/new/tb_division_ckt.vhd
+Note: Test Case 2: 100 / 10
+Time: 270 ns  Iteration: 1  Process: /division_ckt_tb/stim_proc  File: D:/coding/vivado_codes/cuckoo_filter/cuckoo_filter.srcs/sim_1/new/tb_division_ckt.vhd
+Note: Test Case 3: 8 / 12
+Time: 490 ns  Iteration: 1  Process: /division_ckt_tb/stim_proc  File: D:/coding/vivado_codes/cuckoo_filter/cuckoo_filter.srcs/sim_1/new/tb_division_ckt.vhd
+Note: Test Case 4: 255 / 1
+Time: 710 ns  Iteration: 1  Process: /division_ckt_tb/stim_proc  File: D:/coding/vivado_codes/cuckoo_filter/cuckoo_filter.srcs/sim_1/new/tb_division_ckt.vhd
